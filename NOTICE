@@ -1,0 +1,25 @@
+OpenEInvoice
+Copyright 2026 OpenEInvoice contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE.txt).
+
+This product is a modified version of ZUGFeRD-csharp
+(https://github.com/stephanstapel/ZUGFeRD-csharp)
+Copyright STwo Industries GmbH, Stephan Stapel and contributors
+Licensed under the Apache License, Version 2.0.
+
+OpenEInvoice is not affiliated with STwo Industries GmbH.
+
+------------------------------------------------------------------------
+
+OpenEInvoice.Pdf includes the following third-party files:
+
+Lato fonts (Lato-Regular.ttf, Lato-Bold.ttf)
+Copyright (c) 2010-2014 by tyPoland Lukasz Dziedzic (team@latofonts.com)
+with Reserved Font Name "Lato"
+Licensed under the SIL Open Font License, Version 1.1
+(see src/OpenEInvoice.Pdf/Resources/Fonts/OFL.txt in the source repository,
+licenses/Lato-OFL.txt in the NuGet package).
+
+sRGB IEC61966-2.1 color profile (sRGB-IEC61966-2.1.icc)
+Copyright (c) 1998 Hewlett-Packard Company

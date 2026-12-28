@@ -14,6 +14,7 @@
 
   <ItemGroup>
     <None Include="$(MSBuildThisFileDirectory)..\docs\images\openeinvoice-icon-128.png" Pack="true" PackagePath="\icon.png" Visible="false" />
+    <None Include="$(MSBuildThisFileDirectory)..\NOTICE" Pack="true" PackagePath="\" Visible="false" />
     <None Include="$(_NuGetReadme)" Pack="true" PackagePath="\README.md" Visible="false" />
   </ItemGroup>
 
