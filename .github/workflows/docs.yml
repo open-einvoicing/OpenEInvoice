@@ -42,8 +42,9 @@ jobs:
           dotnet restore src/OpenEInvoice.Excel/OpenEInvoice.Excel.csproj
           dotnet restore src/OpenEInvoice.Validator/OpenEInvoice.Validator.csproj
 
-      # docfx loads the projects itself; with the projects built first it finds the referenced assemblies
-      # (without, it sometimes reported "project reference without a matching metadata reference")
+      # docfx loads the projects itself and needs the referenced assemblies. Building is not enough to avoid the warning
+      # "project reference without a matching metadata reference": OpenEInvoice must also be loaded before the projects
+      # that reference it, so docs/docfx.json lists each project as its own "src" entry, in that order
       - name: Build projects
         run: |
           dotnet build src/OpenEInvoice.Validator/OpenEInvoice.Validator.csproj --no-restore
