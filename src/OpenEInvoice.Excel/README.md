@@ -1,6 +1,6 @@
 # OpenEInvoice.Excel
 
-![OpenEInvoice](https://raw.githubusercontent.com/w8tcha/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png)
+![OpenEInvoice](https://raw.githubusercontent.com/open-einvoicing/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png)
 
 Excel export for [OpenEInvoice](https://www.nuget.org/packages/OpenEInvoice): converts an e-invoice into an Excel workbook (.xlsx) that recalculates the invoice totals with formulas, so differences between the amounts stated in the invoice and the computed ones are visible at a glance. Useful to check a received invoice or to analyse a rejected one.
 
@@ -37,9 +37,9 @@ To read a hybrid PDF, load it with `InvoicePdfProcessor.LoadFromPdf()` from [Ope
 
 ## Documentation
 
-- [Excel export](https://w8tcha.github.io/OpenEInvoice/articles/excel-export.html)
-- [API reference](https://w8tcha.github.io/OpenEInvoice/api/OpenEInvoice.Excel.html)
-- [Source code and issues](https://github.com/w8tcha/OpenEInvoice)
+- [Excel export](https://open-einvoicing.github.io/OpenEInvoice/articles/excel-export.html)
+- [API reference](https://open-einvoicing.github.io/OpenEInvoice/api/OpenEInvoice.Excel.html)
+- [Source code and issues](https://github.com/open-einvoicing/OpenEInvoice)
 
 ## License
 

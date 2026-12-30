@@ -12,7 +12,7 @@
     <Description>Excel export for OpenEInvoice: converts an e-invoice (ZUGFeRD, Factur-X, XRechnung and the other formats OpenEInvoice reads) into an Excel workbook that recalculates the line, tax and invoice totals with formulas, based on ClosedXML. OpenEInvoice is a community-maintained fork of ZUGFeRD-csharp by Stephan Stapel and is not affiliated with STwo Industries GmbH.</Description>
     <Copyright>Copyright OpenEInvoice contributors. Based on ZUGFeRD-csharp, copyright STwo Industries GmbH and contributors.</Copyright>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/w8tcha/OpenEInvoice</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/open-einvoicing/OpenEInvoice</PackageProjectUrl>
     <PackageTags>einvoice e-invoice zugferd factur-x xrechnung excel xlsx invoice</PackageTags>
     <PackageReleaseNotes>1.0.1
 * Includes the reader and writer fixes of OpenEInvoice 1.0.1
@@ -21,7 +21,7 @@
 1.0.0
 First release as a NuGet package. The workbook is written with ClosedXML instead of EPPlus, so no EPPlus license setting is needed.</PackageReleaseNotes>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <RepositoryUrl>https://github.com/w8tcha/OpenEInvoice</RepositoryUrl>
+    <RepositoryUrl>https://github.com/open-einvoicing/OpenEInvoice</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <IncludeSymbols>True</IncludeSymbols>

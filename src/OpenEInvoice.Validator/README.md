@@ -1,6 +1,6 @@
 # OpenEInvoice.Validator
 
-![OpenEInvoice](https://raw.githubusercontent.com/w8tcha/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png)
+![OpenEInvoice](https://raw.githubusercontent.com/open-einvoicing/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png)
 
 Validation for [OpenEInvoice](https://www.nuget.org/packages/OpenEInvoice): checks an e-invoice XML file or a ZUGFeRD / Factur-X PDF against the XML schema and the official Schematron rules, the same rules the KoSIT validator and the receiving platforms apply.
 
@@ -64,9 +64,9 @@ Without veraPDF only the built-in checks run, a subset of PDF/A-3 that covers wh
 
 ## Documentation
 
-- [Validating invoices](https://w8tcha.github.io/OpenEInvoice/articles/validation.html): rule pack versions, report contents, rule ids, security
-- [API reference](https://w8tcha.github.io/OpenEInvoice/api-validator/OpenEInvoice.Validator.html)
-- [Source code and issues](https://github.com/w8tcha/OpenEInvoice)
+- [Validating invoices](https://open-einvoicing.github.io/OpenEInvoice/articles/validation.html): rule pack versions, report contents, rule ids, security
+- [API reference](https://open-einvoicing.github.io/OpenEInvoice/api-validator/OpenEInvoice.Validator.html)
+- [Source code and issues](https://github.com/open-einvoicing/OpenEInvoice)
 
 ## License
 

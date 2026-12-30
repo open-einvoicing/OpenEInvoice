@@ -1,20 +1,20 @@
 # OpenEInvoice
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/w8tcha/OpenEInvoice/master/docs/images/openeinvoice-banner-dark.png">
-  <img alt="OpenEInvoice" src="https://raw.githubusercontent.com/w8tcha/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png" width="640">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-einvoicing/OpenEInvoice/master/docs/images/openeinvoice-banner-dark.png">
+  <img alt="OpenEInvoice" src="https://raw.githubusercontent.com/open-einvoicing/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png" width="640">
 </picture>
 
 [![NuGet](https://img.shields.io/nuget/v/OpenEInvoice.svg?style=flat&logo=nuget)](https://www.nuget.org/packages/OpenEInvoice)
 [![Downloads](https://img.shields.io/nuget/dt/OpenEInvoice.svg?style=flat&logo=nuget)](https://www.nuget.org/packages/OpenEInvoice)
-[![Release](https://github.com/w8tcha/OpenEInvoice/actions/workflows/release.yml/badge.svg)](https://github.com/w8tcha/OpenEInvoice/actions/workflows/release.yml)
-[![build dotnet](https://github.com/w8tcha/OpenEInvoice/actions/workflows/dotnet.yml/badge.svg)](https://github.com/w8tcha/OpenEInvoice/actions/workflows/dotnet.yml)
-[![Documentation](https://img.shields.io/badge/docs-w8tcha.github.io-blue)](https://w8tcha.github.io/OpenEInvoice/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/w8tcha/OpenEInvoice/blob/master/LICENSE.txt)
+[![Release](https://github.com/open-einvoicing/OpenEInvoice/actions/workflows/release.yml/badge.svg)](https://github.com/open-einvoicing/OpenEInvoice/actions/workflows/release.yml)
+[![build dotnet](https://github.com/open-einvoicing/OpenEInvoice/actions/workflows/dotnet.yml/badge.svg)](https://github.com/open-einvoicing/OpenEInvoice/actions/workflows/dotnet.yml)
+[![Documentation](https://img.shields.io/badge/docs-open-einvoicing.github.io-blue)](https://open-einvoicing.github.io/OpenEInvoice/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/open-einvoicing/OpenEInvoice/blob/master/LICENSE.txt)
 
 OpenEInvoice is an open-source .NET library for reading and writing electronic invoices: ZUGFeRD, Factur-X and XRechnung as CII or UBL XML or embedded in PDF/A-3, Peppol, and the national e-invoice formats of more than 50 countries. One object model, `InvoiceDescriptor`, is written to every format, and reading detects the format by itself.
 
-OpenEInvoice is a community-maintained fork of [ZUGFeRD-csharp](https://github.com/stephanstapel/ZUGFeRD-csharp) by Stephan Stapel and is not affiliated with STwo Industries GmbH. Coming from ZUGFeRD-csharp? See [Migrating from ZUGFeRD-csharp](https://w8tcha.github.io/OpenEInvoice/articles/migration.html).
+OpenEInvoice is a community-maintained fork of [ZUGFeRD-csharp](https://github.com/stephanstapel/ZUGFeRD-csharp) by Stephan Stapel and is not affiliated with STwo Industries GmbH. Coming from ZUGFeRD-csharp? See [Migrating from ZUGFeRD-csharp](https://open-einvoicing.github.io/OpenEInvoice/articles/migration.html).
 
 ## Features
 
@@ -29,7 +29,7 @@ OpenEInvoice is a community-maintained fork of [ZUGFeRD-csharp](https://github.c
 - **Validation:** `OpenEInvoice.Validator` checks XML files and ZUGFeRD / Factur-X PDFs against the official schemas and Schematron rules of EN 16931, XRechnung, Peppol BIS Billing 3.0 and the Factur-X profiles (.NET Framework 4.6.2+, .NET 10+). `PdfAValidator` checks the PDF/A-3 conformance of hybrid PDFs, with built-in checks and optionally veraPDF.
 - **Add-ons:** hybrid PDF/A-3 invoices, a PDF view of any invoice, also as complete ZUGFeRD PDF from an XRechnung, PAdES signatures (`OpenEInvoice.Pdf`), and Excel export with calculation checks (`OpenEInvoice.Excel`).
 
-OpenEInvoice writes and reads the documents and signs PDFs (PAdES). The signatures national formats require in the XML (e.g. XAdES), QR codes and the submission to government platforms are not part of it. [Formats by country](https://w8tcha.github.io/OpenEInvoice/articles/formats-by-country.html) lists which format each country requires and how far it is supported.
+OpenEInvoice writes and reads the documents and signs PDFs (PAdES). The signatures national formats require in the XML (e.g. XAdES), QR codes and the submission to government platforms are not part of it. [Formats by country](https://open-einvoicing.github.io/OpenEInvoice/articles/formats-by-country.html) lists which format each country requires and how far it is supported.
 
 ## Comparison
 
@@ -50,7 +50,7 @@ ZUGFeRD-csharp, the library OpenEInvoice continues, was archived with release 18
 | Excel export | Yes | Not on NuGet | Not stated |
 | .NET | .NET Standard 2.0 and 2.1, .NET Framework 4.8, .NET 10, .NET 11 | .NET Standard 2.0 and 2.1, .NET Framework 4.6.1 and 4.8, .NET 8 | .NET 6+, .NET Framework 4.6 and 4.8 |
 
-The [full comparison](https://w8tcha.github.io/OpenEInvoice/articles/comparison.html) lists all features with sources.
+The [full comparison](https://open-einvoicing.github.io/OpenEInvoice/articles/comparison.html) lists all features with sources.
 
 ## Installation
 
@@ -110,20 +110,20 @@ InvoicePdfProcessor.SaveToPdf("invoice.pdf", ZUGFeRDVersion.Version23, Profile.C
     ZUGFeRDFormats.CII, "invoice-visual.pdf", desc);
 ```
 
-## Documentation
+## ^
 
-The guide and the API reference are published at **https://w8tcha.github.io/OpenEInvoice/**:
+The guide and the API reference are published at **https://open-einvoicing.github.io/OpenEInvoice/**:
 
-- [Getting started](https://w8tcha.github.io/OpenEInvoice/articles/getting-started.html): create, save and load an invoice
-- [Migrating from ZUGFeRD-csharp](https://w8tcha.github.io/OpenEInvoice/articles/migration.html)
-- [Comparison with ZUGFeRD-csharp and FactoorSharp](https://w8tcha.github.io/OpenEInvoice/articles/comparison.html)
-- [Profiles and formats](https://w8tcha.github.io/OpenEInvoice/articles/profiles-and-formats.html): which versions, profiles and formats can be read and written
-- [Formats by country](https://w8tcha.github.io/OpenEInvoice/articles/formats-by-country.html): the format each country requires, with an example for each supported one
-- [Working with ZUGFeRD PDF files](https://w8tcha.github.io/OpenEInvoice/articles/pdf-invoices.html): create and read hybrid PDF/A-3 invoices, render an invoice as PDF
-- [Validating invoices](https://w8tcha.github.io/OpenEInvoice/articles/validation.html): check XML and PDF invoices against the official rules
-- [Excel export](https://w8tcha.github.io/OpenEInvoice/articles/excel-export.html): convert an invoice into a workbook that recalculates the totals
-- [ZUGFeRD details](https://w8tcha.github.io/OpenEInvoice/articles/zugferd-details.html)
-- [API reference](https://w8tcha.github.io/OpenEInvoice/api/OpenEInvoice.html)
+- [Getting started](https://open-einvoicing.github.io/OpenEInvoice/articles/getting-started.html): create, save and load an invoice
+- [Migrating from ZUGFeRD-csharp](https://open-einvoicing.github.io/OpenEInvoice/articles/migration.html)
+- [Comparison with ZUGFeRD-csharp and FactoorSharp](https://open-einvoicing.github.io/OpenEInvoice/articles/comparison.html)
+- [Profiles and formats](https://open-einvoicing.github.io/OpenEInvoice/articles/profiles-and-formats.html): which versions, profiles and formats can be read and written
+- [Formats by country](https://open-einvoicing.github.io/OpenEInvoice/articles/formats-by-country.html): the format each country requires, with an example for each supported one
+- [Working with ZUGFeRD PDF files](https://open-einvoicing.github.io/OpenEInvoice/articles/pdf-invoices.html): create and read hybrid PDF/A-3 invoices, render an invoice as PDF
+- [Validating invoices](https://open-einvoicing.github.io/OpenEInvoice/articles/validation.html): check XML and PDF invoices against the official rules
+- [Excel export](https://open-einvoicing.github.io/OpenEInvoice/articles/excel-export.html): convert an invoice into a workbook that recalculates the totals
+- [ZUGFeRD details](https://open-einvoicing.github.io/OpenEInvoice/articles/zugferd-details.html)
+- [API reference](https://open-einvoicing.github.io/OpenEInvoice/api/OpenEInvoice.html)
 
 ## Building from source
 
@@ -143,8 +143,8 @@ dotnet test OpenEInvoice.slnx
 | `documentation/` | Official schemas and specifications the tests validate against |
 | `docs/` | The documentation site (docfx) |
 
-Bug reports and pull requests are welcome on [GitHub](https://github.com/w8tcha/OpenEInvoice/issues).
+Bug reports and pull requests are welcome on [GitHub](https://github.com/open-einvoicing/OpenEInvoice/issues).
 
 ## License
 
-OpenEInvoice is licensed under the [Apache License 2.0](https://github.com/w8tcha/OpenEInvoice/blob/master/LICENSE.txt). It is based on ZUGFeRD-csharp by Stephan Stapel, also licensed under the Apache License 2.0.
+OpenEInvoice is licensed under the [Apache License 2.0](https://github.com/open-einvoicing/OpenEInvoice/blob/master/LICENSE.txt). It is based on ZUGFeRD-csharp by Stephan Stapel, also licensed under the Apache License 2.0.

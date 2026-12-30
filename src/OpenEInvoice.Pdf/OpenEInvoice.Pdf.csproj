@@ -9,7 +9,7 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageId>OpenEInvoice.Pdf</PackageId>
     <PackageTags>einvoice e-invoice zugferd factur-x facturx xrechnung pdf pdfa invoice visualization render</PackageTags>
-    <RepositoryUrl>https://github.com/w8tcha/OpenEInvoice</RepositoryUrl>
+    <RepositoryUrl>https://github.com/open-einvoicing/OpenEInvoice</RepositoryUrl>
     <UserSecretsId>ceeaa3c6-7c48-4061-b8f6-da26a9de5879</UserSecretsId>
     <RepositoryType>git</RepositoryType>
     <IncludeSymbols>True</IncludeSymbols>
@@ -36,7 +36,7 @@ First release as OpenEInvoice.Pdf, the community-maintained continuation of ZUGF
     <AssemblyName>OpenEInvoice.Pdf</AssemblyName>	
     <Description>PDF/A-3 support for OpenEInvoice: embed ZUGFeRD, Factur-X and XRechnung invoice XML into PDF files and read it back, and render any invoice as PDF (also as complete ZUGFeRD PDF from an XRechnung). Includes the Lato font under the SIL Open Font License 1.1. OpenEInvoice is a community-maintained fork of ZUGFeRD-csharp by Stephan Stapel and is not affiliated with STwo Industries GmbH.</Description>
     <Copyright>Copyright OpenEInvoice contributors. Based on ZUGFeRD-csharp, copyright STwo Industries GmbH and contributors.</Copyright>
-    <PackageProjectUrl>https://github.com/w8tcha/OpenEInvoice</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/open-einvoicing/OpenEInvoice</PackageProjectUrl>
     <PackageLicenseExpression>Apache-2.0 AND OFL-1.1</PackageLicenseExpression>
     <SignAssembly>True</SignAssembly>
     <AssemblyOriginatorKeyFile>$(MSBuildThisFileDirectory)..\..\OpenEInvoice.snk</AssemblyOriginatorKeyFile>

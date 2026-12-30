@@ -1,6 +1,6 @@
 # OpenEInvoice.Pdf
 
-![OpenEInvoice](https://raw.githubusercontent.com/w8tcha/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png)
+![OpenEInvoice](https://raw.githubusercontent.com/open-einvoicing/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png)
 
 PDF support for [OpenEInvoice](https://www.nuget.org/packages/OpenEInvoice):
 
@@ -98,10 +98,10 @@ RSA and ECDSA keys, SHA-256, SHA-384 or SHA-512. No trusted timestamp (B-T) and 
 
 ## Documentation
 
-- [Working with ZUGFeRD PDF files](https://w8tcha.github.io/OpenEInvoice/articles/pdf-invoices.html)
-- [Profiles and formats](https://w8tcha.github.io/OpenEInvoice/articles/profiles-and-formats.html)
-- [API reference](https://w8tcha.github.io/OpenEInvoice/api/OpenEInvoice.Pdf.html)
-- [Source code and issues](https://github.com/w8tcha/OpenEInvoice)
+- [Working with ZUGFeRD PDF files](https://open-einvoicing.github.io/OpenEInvoice/articles/pdf-invoices.html)
+- [Profiles and formats](https://open-einvoicing.github.io/OpenEInvoice/articles/profiles-and-formats.html)
+- [API reference](https://open-einvoicing.github.io/OpenEInvoice/api/OpenEInvoice.Pdf.html)
+- [Source code and issues](https://github.com/open-einvoicing/OpenEInvoice)
 
 ## License
 

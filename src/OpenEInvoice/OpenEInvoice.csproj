@@ -6,7 +6,7 @@
     <Company>OpenEInvoice</Company>
     <Description>Community-maintained open-source .NET library for reading and creating e-invoices in the ZUGFeRD, Factur-X and XRechnung formats (EN 16931, CII and UBL). OpenEInvoice is a fork of ZUGFeRD-csharp by Stephan Stapel and is not affiliated with STwo Industries GmbH.</Description>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/w8tcha/OpenEInvoice</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/open-einvoicing/OpenEInvoice</PackageProjectUrl>
     <PackageTags>einvoice e-invoice zugferd factur-x facturx xrechnung en16931 cii ubl xml pdf invoice</PackageTags>
     <Copyright>Copyright OpenEInvoice contributors. Based on ZUGFeRD-csharp, copyright STwo Industries GmbH and contributors.</Copyright>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
@@ -34,7 +34,7 @@ First release as OpenEInvoice, the community-maintained continuation of ZUGFeRD-
 * Many reader, writer and validator bugfixes</PackageReleaseNotes>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageId>OpenEInvoice</PackageId>
-    <RepositoryUrl>https://github.com/w8tcha/OpenEInvoice</RepositoryUrl>
+    <RepositoryUrl>https://github.com/open-einvoicing/OpenEInvoice</RepositoryUrl>
     <UserSecretsId>ceeaa3c6-7c48-4061-b8f6-da26a9de5879</UserSecretsId>
     <RepositoryType>git</RepositoryType>
     <IncludeSymbols>True</IncludeSymbols>

@@ -15,7 +15,7 @@
     <Description>Validation for OpenEInvoice: checks an e-invoice XML file or a ZUGFeRD / Factur-X PDF against the XML schema and the official Schematron rules of EN 16931, XRechnung, Peppol BIS Billing 3.0 and the Factur-X / ZUGFeRD profiles, using Saxon-HE 10 on .NET Framework and SaxonCS-HE on .NET 10 and later. The rule files are downloaded on demand and checked against pinned SHA-256 hashes. OpenEInvoice is a community-maintained fork of ZUGFeRD-csharp by Stephan Stapel and is not affiliated with STwo Industries GmbH.</Description>
     <Copyright>Copyright OpenEInvoice contributors. Based on ZUGFeRD-csharp, copyright STwo Industries GmbH and contributors.</Copyright>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/w8tcha/OpenEInvoice</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/open-einvoicing/OpenEInvoice</PackageProjectUrl>
     <PackageTags>einvoice e-invoice zugferd factur-x xrechnung peppol en16931 validation validator schematron xsd</PackageTags>
     <PackageReleaseNotes>1.0.1
 * .NET Framework 4.6.2 and 4.8 are supported, with Saxon-HE 10 (MPL-2.0); .NET 10 and later keep using SaxonCS-HE
@@ -25,7 +25,7 @@
 1.0.0
 First release as a NuGet package.</PackageReleaseNotes>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <RepositoryUrl>https://github.com/w8tcha/OpenEInvoice</RepositoryUrl>
+    <RepositoryUrl>https://github.com/open-einvoicing/OpenEInvoice</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <IncludeSymbols>True</IncludeSymbols>
