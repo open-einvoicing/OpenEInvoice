@@ -23,7 +23,48 @@ jobs:
         sudo apt-get update
         sudo apt-get install -y ttf-mscorefonts-installer
     - name: Actual test
-      run: dotnet test OpenEInvoice.slnx
+      run: dotnet test OpenEInvoice.slnx --settings coverage.runsettings --collect:"XPlat Code Coverage" --results-directory ./coverage
+    - name: Generate coverage report
+      uses: danielpalme/ReportGenerator-GitHub-Action@v5
+      with:
+        reports: 'coverage/**/coverage.cobertura.xml'
+        targetdir: 'coverage-report'
+        reporttypes: 'HtmlInline;Cobertura;MarkdownSummaryGithub;Badges'
+    - name: Publish coverage summary
+      run: cat coverage-report/SummaryGithub.md >> "$GITHUB_STEP_SUMMARY"
+    - name: Upload coverage report
+      uses: actions/upload-artifact@v7
+      with:
+        name: coverage-report
+        path: coverage-report
+
+  # publishes the badges shown in the README to the "badges" branch; a separate job, so that only it can write
+  coverage-badge:
+
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+    - uses: actions/download-artifact@v8
+      with:
+        name: coverage-report
+        path: coverage-report
+    - name: Publish coverage badges
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: |
+        mkdir badges
+        cp coverage-report/badge_linecoverage.svg coverage-report/badge_branchcoverage.svg badges/
+        cd badges
+        git init -q -b badges
+        git add .
+        git -c user.name="github-actions[bot]" \
+          -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+          commit -q -m "Update coverage badges"
+        git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" badges
 
   # the validator uses Saxon-HE 10 on .NET Framework; those tests only run on Windows
   netframework:
