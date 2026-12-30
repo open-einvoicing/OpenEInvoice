@@ -187,7 +187,7 @@ public class SifenParaguayTests : TestBase
     } // !TestRejectsWhatTheSetDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateBase(string no)
+    internal static InvoiceDescriptor _CreateBase(string no)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 12, 11, 10, 30, 0, DateTimeKind.Unspecified), CurrencyCodes.PYG);
         desc.SetSeller("Empresa Demo S.A.", null, "ASUNCION (DISTRITO)", "Av. España 1234", CountryCodes.PY);
@@ -205,7 +205,7 @@ public class SifenParaguayTests : TestBase
     } // !_CreateBase()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase("001-001-1");
         var line = desc.AddTradeLineItem("Producto", netUnitPrice: 454545.45m, unitCode: QuantityCodes.C62, billedQuantity: 2m, categoryCode: TaxCategoryCodes.S, taxPercent: 10m, sellerAssignedID: "PROD001");

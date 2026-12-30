@@ -130,7 +130,7 @@ public class HrCiusTests : TestBase
     } // !_AssertRule()
 
 
-    private static InvoiceDescriptor _CreateCroatianInvoice()
+    internal static InvoiceDescriptor _CreateCroatianInvoice()
     {
         var desc = InvoiceProvider.CreateInvoice();
         desc.Profile = Profile.HRCIUS;

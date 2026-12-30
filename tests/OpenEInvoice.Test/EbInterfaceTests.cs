@@ -231,7 +231,7 @@ public class EbInterfaceTests : TestBase
     } // !TestGetVersion()
 
 
-    private static InvoiceDescriptor _CreateAustrianInvoice()
+    internal static InvoiceDescriptor _CreateAustrianInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("RE-2026-042", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.EUR);
         desc.SetSeller("Lieferant GmbH", "1010", "Wien", "Stephansplatz 1", CountryCodes.AT, legalOrganization: new LegalOrganization(null, "123456a"));

@@ -223,7 +223,7 @@ public class ZatcaTests : TestBase
     } // !TestPlainUblIsNotTakenForZatca()
 
 
-    private static InvoiceDescriptor _CreateSaudiInvoice()
+    internal static InvoiceDescriptor _CreateSaudiInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("INV-2026-0042", new DateTime(2026, 12, 10, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.SAR);
         desc.InvoiceIssueTime = "10:15:00";

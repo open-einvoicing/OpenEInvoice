@@ -267,7 +267,7 @@ public class SiiDteTests : TestBase
     } // !TestBoletaExentaAndGrossAmounts()
 
 
-    private static InvoiceDescriptor _CreateBase(string folio)
+    internal static InvoiceDescriptor _CreateBase(string folio)
     {
         var desc = InvoiceDescriptor.CreateInvoice(folio, new DateTime(2026, 12, 11, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.CLP);
         desc.SetSeller("Empresa Demo SpA", null, "Santiago", "Av. Providencia 1234", CountryCodes.CL);
@@ -282,7 +282,7 @@ public class SiiDteTests : TestBase
     } // !_CreateBase()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase("1234");
         var line = desc.AddTradeLineItem("Silla ergonómica", netUnitPrice: 89990m, unitCode: QuantityCodes.C62, billedQuantity: 2m, categoryCode: TaxCategoryCodes.S, taxPercent: 19m, sellerAssignedID: "SIL-1");

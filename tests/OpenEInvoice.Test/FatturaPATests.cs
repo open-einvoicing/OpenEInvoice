@@ -180,7 +180,7 @@ public class FatturaPATests : TestBase
     } // !TestOfficialSamplesAreReadAndRewritten()
 
 
-    private static InvoiceDescriptor _CreateItalianInvoice()
+    internal static InvoiceDescriptor _CreateItalianInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("FT/2026/123", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.EUR);
         desc.SetSeller("Fornitore S.r.l.", "00184", "Roma", "Via Nazionale 1", CountryCodes.IT);

@@ -271,7 +271,7 @@ public class FinvoiceTests : TestBase
     } // !TestGetVersion()
 
 
-    private static InvoiceDescriptor _CreateFinnishInvoice()
+    internal static InvoiceDescriptor _CreateFinnishInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("LASKU-2026-42", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.EUR);
         desc.SetSeller("Toimittaja Oy", "00100", "Helsinki", "Mannerheimintie 1", CountryCodes.FI);

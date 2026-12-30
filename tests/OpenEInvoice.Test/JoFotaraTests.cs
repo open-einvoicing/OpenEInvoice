@@ -202,7 +202,7 @@ public class JoFotaraTests : TestBase
     } // !_SetSeller()
 
 
-    private static InvoiceDescriptor _CreateSalesInvoice()
+    internal static InvoiceDescriptor _CreateSalesInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("1001", new DateTime(2026, 12, 11, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.JOD);
         _SetSeller(desc);

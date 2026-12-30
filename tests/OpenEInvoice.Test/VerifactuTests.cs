@@ -175,7 +175,7 @@ public class VerifactuTests : TestBase
     } // !TestMissingDataIsRejected()
 
 
-    private static VerifactuSettings _Settings() => new()
+    internal static VerifactuSettings _Settings() => new()
     {
         ProducerName = "Software Ejemplo SL",
         ProducerTaxId = "B12345674",
@@ -187,7 +187,7 @@ public class VerifactuTests : TestBase
     };
 
 
-    private static InvoiceDescriptor _CreateInvoice(string no, InvoiceType type)
+    internal static InvoiceDescriptor _CreateInvoice(string no, InvoiceType type)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 11, 20, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.EUR);
         desc.Type = type;

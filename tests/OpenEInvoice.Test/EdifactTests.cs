@@ -254,7 +254,7 @@ public class EdifactTests : TestBase
     } // !TestCharactersOutsideOfLatin1AreReplaced()
 
 
-    private static EdifactSettings _Settings() => new() { PreparationTime = new DateTime(2026, 12, 1, 10, 30, 0, DateTimeKind.Unspecified) };
+    internal static EdifactSettings _Settings() => new() { PreparationTime = new DateTime(2026, 12, 1, 10, 30, 0, DateTimeKind.Unspecified) };
 
 
     private static byte[] _Save(InvoiceDescriptor d, EdifactSettings settings)
@@ -295,7 +295,7 @@ public class EdifactTests : TestBase
     } // !_Segments()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var d = InvoiceDescriptor.CreateInvoice("RE-2026-471", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.EUR);
         d.SetSeller("Lieferant GmbH", "80333", "München", "Lieferantenstraße 20", CountryCodes.DE, globalID: new GlobalID(GlobalIDSchemeIdentifiers.GLN, "4000001123452"));

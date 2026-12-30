@@ -236,7 +236,7 @@ internal class InvoiceDescriptorHaciendaCRWriter : IInvoiceDescriptorWriter
         {
             return "A currency other than colones (CRC) needs the exchange rate (TaxExchangeRate, colones per unit).";
         }
-        if ((Identification(d.SellerTaxRegistration, d.Seller).Type is null or "05") || ((d.Seller.Name?.Trim().Length ?? 0) < 5))
+        if ((Identification(d.SellerTaxRegistration, d.Seller).Type is null or "05") || ((d.Seller?.Name?.Trim().Length ?? 0) < 5))
         {
             return "The issuer needs its name (at least 5 characters) and its identification (tax registration FC or VA: cédula física 9 digits, jurídica 10, DIMEX 11 or 12, NITE 10).";
         }

@@ -194,7 +194,7 @@ public class SriEcuadorTests : TestBase
     } // !TestRejectsWhatTheSriDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateBase(string no)
+    internal static InvoiceDescriptor _CreateBase(string no)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 12, 11, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.USD);
         desc.SetSeller("Comercial Andina S.A.", null, "Quito", "Av. Amazonas N34-120", CountryCodes.EC);
@@ -206,7 +206,7 @@ public class SriEcuadorTests : TestBase
     } // !_CreateBase()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase("001-001-123");
         var line = desc.AddTradeLineItem("Laptop", netUnitPrice: 850m, unitCode: QuantityCodes.C62, billedQuantity: 2m, categoryCode: TaxCategoryCodes.S, taxPercent: 15m, sellerAssignedID: "LAP-1");

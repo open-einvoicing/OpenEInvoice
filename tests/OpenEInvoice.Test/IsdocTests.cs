@@ -193,7 +193,7 @@ public class IsdocTests : TestBase
     } // !TestGetVersion()
 
 
-    private static InvoiceDescriptor _CreateCzechInvoice()
+    internal static InvoiceDescriptor _CreateCzechInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("FV2026042", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.CZK);
         desc.SetSeller("Dodavatel s.r.o.", "110 00", "Praha", "Na Příkopě 12/3", CountryCodes.CZ);

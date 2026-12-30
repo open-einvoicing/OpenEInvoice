@@ -214,7 +214,7 @@ public class UblTrTests : TestBase
     } // !TestPlainUblIsNotTakenForUblTr()
 
 
-    private static InvoiceDescriptor _CreateTurkishInvoice()
+    internal static InvoiceDescriptor _CreateTurkishInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("ABC2026000000042", new DateTime(2026, 12, 10, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.TRY);
         desc.InvoiceIssueTime = "14:42:00";

@@ -239,7 +239,7 @@ public class CamInvoiceTests : TestBase
     /// <summary>
     /// The invoice of the CamInvoice sample: rice with VAT, cigarettes with specific tax, public lighting tax and VAT
     /// </summary>
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("INV-0000002", new DateTime(2024, 6, 8, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.KHR);
         desc.Type = InvoiceType.TaxInvoice;

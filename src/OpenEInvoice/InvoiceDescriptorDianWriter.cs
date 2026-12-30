@@ -306,7 +306,7 @@ internal class InvoiceDescriptorDianWriter : IInvoiceDescriptorWriter
         {
             return "The seller needs its NIT as tax registration (FC or VA).";
         }
-        if (string.IsNullOrWhiteSpace(d.Seller.Name) || string.IsNullOrWhiteSpace(d.Buyer?.Name))
+        if (string.IsNullOrWhiteSpace(d.Seller?.Name) || string.IsNullOrWhiteSpace(d.Buyer?.Name))
         {
             return "Seller and buyer need a name.";
         }

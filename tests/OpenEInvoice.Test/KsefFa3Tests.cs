@@ -211,7 +211,7 @@ public class KsefFa3Tests : TestBase
     } // !TestVersionIsDetected()
 
 
-    private static InvoiceDescriptor _CreatePolishInvoice()
+    internal static InvoiceDescriptor _CreatePolishInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("FV/2026/12/001", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.PLN);
         _SetSeller(desc);

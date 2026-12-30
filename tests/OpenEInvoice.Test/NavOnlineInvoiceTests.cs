@@ -200,7 +200,7 @@ public class NavOnlineInvoiceTests : TestBase
     } // !TestRejectsWhatNavDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("2026/000123", new DateTime(2026, 12, 11, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.HUF);
         desc.SetSeller("Értékesítő Kft", "1234", "Budapest", "Hármas utca 1", CountryCodes.HU);

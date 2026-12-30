@@ -141,7 +141,7 @@ public class DbnaTests : TestBase
     /// <summary>
     /// A line with state and local sales tax, a discount and a GTIN, an exempt service, a document allowance and charge
     /// </summary>
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("INV-10004", new DateTime(2026, 12, 10, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.USD);
         desc.AddNote("This is an example");

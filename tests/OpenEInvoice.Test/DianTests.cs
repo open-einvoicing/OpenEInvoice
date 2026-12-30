@@ -234,7 +234,7 @@ public class DianTests : TestBase
     } // !TestNitCheckDigitAndPlainUblIsNotTakenForDian()
 
 
-    private static InvoiceDescriptor _CreateColombianInvoice()
+    internal static InvoiceDescriptor _CreateColombianInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("SETP990000042", new DateTime(2026, 12, 11, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.COP);
         desc.InvoiceIssueTime = "10:15:00";

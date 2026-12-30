@@ -483,7 +483,7 @@ public class PintTests : TestBase
     } // !_CreateInvoice()
 
 
-    private static InvoiceDescriptor _CreateUaeInvoice()
+    internal static InvoiceDescriptor _CreateUaeInvoice()
     {
         var desc = _CreateInvoice(Profile.PintAE);
         desc.TransactionTypeCode = "10000010";
@@ -510,7 +510,7 @@ public class PintTests : TestBase
     } // !_CreateUaeInvoice()
 
 
-    private static InvoiceDescriptor _CreateGstInvoice(Profile profile, TaxCategoryCodes category = TaxCategoryCodes.S)
+    internal static InvoiceDescriptor _CreateGstInvoice(Profile profile, TaxCategoryCodes category = TaxCategoryCodes.S)
     {
         var desc = _CreateInvoice(profile);
         foreach (var tax in desc.Taxes)

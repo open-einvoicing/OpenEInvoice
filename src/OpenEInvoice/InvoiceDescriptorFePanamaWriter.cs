@@ -239,7 +239,7 @@ internal class InvoiceDescriptorFePanamaWriter : IInvoiceDescriptorWriter
         {
             return "The issuer needs its phone number of 7 or 8 digits (SellerContact.PhoneNo).";
         }
-        if (_ReceiverType(d) == "01" && (string.IsNullOrWhiteSpace(d.Buyer.Street) || !_HasLocation(d.Buyer)))
+        if (_ReceiverType(d) == "01" && (string.IsNullOrWhiteSpace(d.Buyer?.Street) || !_HasLocation(d.Buyer)))
         {
             return "A receiver with RUC needs its address and location (AddressLine3, CountrySubdivisionName, City) like the issuer.";
         }

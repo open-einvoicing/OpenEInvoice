@@ -416,7 +416,7 @@ public class CfdiTests : TestBase
     } // !TestPaymentReceiptChecks()
 
 
-    private static InvoiceDescriptor _CreatePaymentReceipt()
+    internal static InvoiceDescriptor _CreatePaymentReceipt()
     {
         var desc = InvoiceDescriptor.CreateInvoice("P-17", new DateTime(2026, 12, 11, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.MXN);
         desc.InvoiceIssueTime = "08:00:00";
@@ -432,7 +432,7 @@ public class CfdiTests : TestBase
     } // !_CreatePaymentReceipt()
 
 
-    private static InvoiceDescriptor _CreateMexicanInvoice()
+    internal static InvoiceDescriptor _CreateMexicanInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("A-1042", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.MXN);
         desc.InvoiceIssueTime = "10:15:00";

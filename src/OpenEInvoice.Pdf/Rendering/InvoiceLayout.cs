@@ -342,7 +342,8 @@ internal sealed class InvoiceLayout
             text.Add((Regular, 7.5, _Muted, detail));
         }
 
-        foreach (var allowanceCharge in line.GetTradeAllowanceCharges())
+        // allowances of the unit price, then those of the line (BG-27, BG-28)
+        foreach (var allowanceCharge in line.GetTradeAllowanceCharges().Concat(line.SpecifiedTradeAllowanceCharges))
         {
             var label = _AllowanceChargeLabel(allowanceCharge) + ": " + _Money(allowanceCharge.ChargeIndicator ? allowanceCharge.ActualAmount : -allowanceCharge.ActualAmount);
             foreach (var wrapped in PdfDocumentBuilder.Wrap(Regular, 7.5, label, _ColDescriptionWidth))

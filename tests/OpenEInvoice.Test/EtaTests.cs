@@ -178,7 +178,7 @@ public class EtaTests : TestBase
     } // !TestRejectsWhatEtaCannotExpress()
 
 
-    private static InvoiceDescriptor _CreateEgyptianInvoice()
+    internal static InvoiceDescriptor _CreateEgyptianInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("INV-2026-0042", new DateTime(2026, 12, 10, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.EGP);
         desc.InvoiceIssueTime = "08:30:00";

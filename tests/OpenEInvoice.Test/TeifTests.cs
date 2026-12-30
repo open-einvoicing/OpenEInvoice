@@ -160,7 +160,7 @@ public class TeifTests : TestBase
     } // !TestRejectsWhatTtnDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("FAC-2026-001", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.TND);
         desc.SetSeller("TechnoSoft SARL", "1082", "Tunis", "15 Rue de la Liberté", CountryCodes.TN);

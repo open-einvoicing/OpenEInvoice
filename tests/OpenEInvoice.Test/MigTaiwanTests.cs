@@ -175,7 +175,7 @@ public class MigTaiwanTests : TestBase
     } // !TestRejectsWhatThePlatformDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateBase(string no)
+    internal static InvoiceDescriptor _CreateBase(string no)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 12, 11, 10, 30, 0, DateTimeKind.Unspecified), CurrencyCodes.TWD);
         desc.SetSeller("示範股份有限公司", null, "台北市", "中正區重慶南路一段122號", CountryCodes.TW);
@@ -188,7 +188,7 @@ public class MigTaiwanTests : TestBase
     } // !_CreateBase()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase("KZ10000101");
         var line = desc.AddTradeLineItem("鉛筆", netUnitPrice: 25m, unitCode: QuantityCodes.C62, billedQuantity: 100m, categoryCode: TaxCategoryCodes.S, taxPercent: 5m, sellerAssignedID: "P-01");

@@ -190,7 +190,7 @@ public class FelGuatemalaTests : TestBase
     } // !TestRejectsWhatTheSatDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateBase()
+    internal static InvoiceDescriptor _CreateBase()
     {
         var desc = InvoiceDescriptor.CreateInvoice("F-1", new DateTime(2026, 12, 11, 10, 30, 0, DateTimeKind.Unspecified), CurrencyCodes.GTQ);
         desc.SetSeller("Comercial Maya S.A.", "01010", "Guatemala", "6a Avenida 10-20 Zona 1", CountryCodes.GT);
@@ -203,7 +203,7 @@ public class FelGuatemalaTests : TestBase
     } // !_CreateBase()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase();
         var line = desc.AddTradeLineItem("Silla", netUnitPrice: 250m, unitCode: QuantityCodes.C62, billedQuantity: 4m, categoryCode: TaxCategoryCodes.S, taxPercent: 12m);

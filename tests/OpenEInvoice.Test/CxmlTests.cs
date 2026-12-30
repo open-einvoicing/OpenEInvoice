@@ -311,7 +311,7 @@ public class CxmlTests : TestBase
     } // !TestRejectsInvoicesWithoutOrder()
 
 
-    private static CxmlSettings _Settings() => new()
+    internal static CxmlSettings _Settings() => new()
     {
         FromIdentity = "AN01000000001",
         ToIdentity = "AN01000000002",
@@ -345,7 +345,7 @@ public class CxmlTests : TestBase
     } // !_Value()
 
 
-    private static InvoiceDescriptor _CreateInvoice(bool allowancesAndCharges = true)
+    internal static InvoiceDescriptor _CreateInvoice(bool allowancesAndCharges = true)
     {
         var d = InvoiceDescriptor.CreateInvoice("RE-2026-471", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.EUR);
         d.SetSeller("Lieferant GmbH", "80333", "München", "Lieferantenstraße 20", CountryCodes.DE, globalID: new GlobalID(GlobalIDSchemeIdentifiers.GLN, "4000001123452"));

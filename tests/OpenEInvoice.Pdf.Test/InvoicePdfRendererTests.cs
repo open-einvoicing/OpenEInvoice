@@ -221,7 +221,7 @@ public sealed class InvoicePdfRendererTests
 
 
     /// <summary>The texts of a page, decoded through the ToUnicode CMaps of its fonts</summary>
-    private static List<string> _ExtractText(PdfFile file, int pageIndex)
+    internal static List<string> _ExtractText(PdfFile file, int pageIndex)
     {
         var page = file.GetPages()[pageIndex];
         var fonts = page.GetDictionary("Resources").GetDictionary("Font");

@@ -339,7 +339,7 @@ public class OioUblTests : TestBase
     } // !TestGetVersionAndPlainUblIsNotTakenForOioUbl()
 
 
-    private static InvoiceDescriptor _CreateDanishInvoice()
+    internal static InvoiceDescriptor _CreateDanishInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("F-2026-042", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.DKK);
         desc.SetSeller("Leverandør ApS", "2870", "Dyssegård", "Leverandørvej 11", CountryCodes.DK);

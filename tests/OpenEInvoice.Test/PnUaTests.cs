@@ -25,7 +25,7 @@ namespace OpenEInvoice.Test;
 [TestClass]
 public class PnUaTests : TestBase
 {
-    private static readonly InvoiceFormatOptions _Options = InvoiceOptionsBuilder.Create().UsePnUa(new PnUaSettings { TaxOfficeCode = "2650", SignerTaxNumber = "2345678901" }).Build();
+    internal static readonly InvoiceFormatOptions _Options = InvoiceOptionsBuilder.Create().UsePnUa(new PnUaSettings { TaxOfficeCode = "2650", SignerTaxNumber = "2345678901" }).Build();
 
 
     [TestMethod]
@@ -224,7 +224,7 @@ public class PnUaTests : TestBase
     /// <summary>
     /// A correction of tax invoice 125/7: the lines of the test invoice, the first one as a price change of row 4
     /// </summary>
-    private static InvoiceDescriptor _CreateCorrection(InvoiceType type)
+    internal static InvoiceDescriptor _CreateCorrection(InvoiceType type)
     {
         var desc = _CreateInvoice();
         desc.Type = type;
@@ -257,7 +257,7 @@ public class PnUaTests : TestBase
     /// <summary>
     /// A VAT payer buyer; lines at 20 % with discount, 7 %, exempt and 0 % with a unit given by its KSPOVO code
     /// </summary>
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("125", new DateTime(2026, 12, 10, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.UAH);
         _SetParties(desc);

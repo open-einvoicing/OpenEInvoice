@@ -253,7 +253,7 @@ public class SunatTests : TestBase
     } // !_SetSeller()
 
 
-    private static InvoiceDescriptor _CreateFactura()
+    internal static InvoiceDescriptor _CreateFactura()
     {
         var desc = InvoiceDescriptor.CreateInvoice("F001-1234", new DateTime(2026, 12, 11, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.PEN);
         _SetSeller(desc);

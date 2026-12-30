@@ -85,7 +85,7 @@ public class SiatTests : TestBase
     } // !TestElectronicInvoiceAndChecks()
 
 
-    private static SiatSettings _Settings(SiatModality modality) => new()
+    internal static SiatSettings _Settings(SiatModality modality) => new()
     {
         Cufd = "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
         ControlCode = "A19E23EF34124CD",
@@ -95,7 +95,7 @@ public class SiatTests : TestBase
     };
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("15", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.BOB);
         desc.InvoiceIssueTime = "16:03:48";

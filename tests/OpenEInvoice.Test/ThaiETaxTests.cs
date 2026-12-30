@@ -123,7 +123,7 @@ public class ThaiETaxTests : TestBase
     } // !TestRejectsWhatEtdaDoesNotAccept()
 
 
-    private static InvoiceDescriptor _Create(string no, InvoiceType type)
+    internal static InvoiceDescriptor _Create(string no, InvoiceType type)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.THB);
         desc.Type = type;

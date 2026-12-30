@@ -171,7 +171,7 @@ public class EcfDominicanRepublicTests : TestBase
     } // !TestRejectsWhatTheDgiDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateBase(string no)
+    internal static InvoiceDescriptor _CreateBase(string no)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 12, 11, 10, 30, 0, DateTimeKind.Unspecified), CurrencyCodes.DOP);
         desc.SetSeller("Comercial Quisqueya SRL", null, "010101", "Av. Winston Churchill 100", CountryCodes.DO);
@@ -184,7 +184,7 @@ public class EcfDominicanRepublicTests : TestBase
     } // !_CreateBase()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase("1");
         var line = desc.AddTradeLineItem("Silla", netUnitPrice: 2500m, unitCode: QuantityCodes.C62, billedQuantity: 4m, categoryCode: TaxCategoryCodes.S, taxPercent: 18m, sellerAssignedID: "SIL-1");

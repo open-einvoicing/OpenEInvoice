@@ -161,7 +161,7 @@ public class EsfTests : TestBase
     } // !TestMissingDataIsRejected()
 
 
-    private static InvoiceDescriptor _CreateInvoice(string no, InvoiceType type)
+    internal static InvoiceDescriptor _CreateInvoice(string no, InvoiceType type)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 11, 20, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.KZT);
         desc.Type = type;

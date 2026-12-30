@@ -25,7 +25,7 @@ namespace OpenEInvoice.Test;
 [TestClass]
 public class UpdRuTests : TestBase
 {
-    private static readonly InvoiceFormatOptions _Options = InvoiceOptionsBuilder.Create().UseUpdRu(new UpdRuSettings { SignerPosition = "Генеральный директор" }).Build();
+    internal static readonly InvoiceFormatOptions _Options = InvoiceOptionsBuilder.Create().UseUpdRu(new UpdRuSettings { SignerPosition = "Генеральный директор" }).Build();
 
 
     [TestMethod]
@@ -144,7 +144,7 @@ public class UpdRuTests : TestBase
     } // !TestRejects()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("УПД-125", new DateTime(2026, 12, 10, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.RUB);
         desc.InvoiceIssueTime = "14:05:30";

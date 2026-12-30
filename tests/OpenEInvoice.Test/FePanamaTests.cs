@@ -208,7 +208,7 @@ public class FePanamaTests : TestBase
     } // !TestRejectsWhatTheDgiDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateBase(string no)
+    internal static InvoiceDescriptor _CreateBase(string no)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 12, 11, 10, 30, 0, DateTimeKind.Unspecified), CurrencyCodes.USD);
         desc.SetSeller("Empresa Demo S.A.", null, "Panama", "Calle 50, Edificio Demo", CountryCodes.PA);
@@ -227,7 +227,7 @@ public class FePanamaTests : TestBase
     } // !_CreateBase()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase("001-1");
         var line = desc.AddTradeLineItem("Producto", netUnitPrice: 45.50m, unitCode: QuantityCodes.C62, billedQuantity: 2m, categoryCode: TaxCategoryCodes.S, taxPercent: 7m, sellerAssignedID: "PROD001");

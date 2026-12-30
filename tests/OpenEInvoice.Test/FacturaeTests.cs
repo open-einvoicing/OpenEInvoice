@@ -218,7 +218,7 @@ public class FacturaeTests : TestBase
     } // !TestGetVersion()
 
 
-    private static InvoiceDescriptor _CreateSpanishInvoice()
+    internal static InvoiceDescriptor _CreateSpanishInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("F2026-0042", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.EUR);
         desc.SetSeller("Proveedor S.L.", "28001", "Madrid", "Calle de Serrano 1", CountryCodes.ES);

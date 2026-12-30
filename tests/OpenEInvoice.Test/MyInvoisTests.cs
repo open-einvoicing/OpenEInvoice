@@ -224,7 +224,7 @@ public class MyInvoisTests : TestBase
     } // !TestOtherUblIsNotTakenForMyInvois()
 
 
-    private static InvoiceDescriptor _CreateMalaysianInvoice()
+    internal static InvoiceDescriptor _CreateMalaysianInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("INV-2026-0042", new DateTime(2026, 12, 11, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.MYR);
         desc.InvoiceIssueTime = "09:15:00";

@@ -221,7 +221,7 @@ public class MyDataTests : TestBase
     } // !TestReadsARequestedDoc()
 
 
-    private static InvoiceDescriptor _CreateSalesInvoice()
+    internal static InvoiceDescriptor _CreateSalesInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("A-17", new DateTime(2026, 12, 11, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.EUR);
         desc.SetSeller("Demo A.E.", "10431", "Athens", "Ermou 1", CountryCodes.GR);

@@ -31,10 +31,9 @@ internal abstract class IInvoiceDescriptorWriter
     {
         if (Validate(descriptor, true))
         {
-            var fs = new FileStream(filename, FileMode.Create, FileAccess.Write);
+            // dispose the stream even if writing fails, otherwise the file stays locked
+            using var fs = new FileStream(filename, FileMode.Create, FileAccess.Write);
             Save(descriptor, fs, format, options);
-            fs.Flush();
-            fs.Close();
         }
     } // !Save()
 

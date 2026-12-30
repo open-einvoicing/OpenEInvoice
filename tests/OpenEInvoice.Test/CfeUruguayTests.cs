@@ -189,7 +189,7 @@ public class CfeUruguayTests : TestBase
     } // !TestRejectsWhatTheDgiDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateBase(string no)
+    internal static InvoiceDescriptor _CreateBase(string no)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 12, 11, 10, 30, 0, DateTimeKind.Unspecified), CurrencyCodes.UYU);
         desc.SetSeller("Comercial del Sur S.A.", null, "Montevideo", "Av. 18 de Julio 1234", CountryCodes.UY);
@@ -203,7 +203,7 @@ public class CfeUruguayTests : TestBase
     } // !_CreateBase()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase("A-123");
         var line = desc.AddTradeLineItem("Silla", netUnitPrice: 2500m, unitCode: QuantityCodes.C62, billedQuantity: 4m, categoryCode: TaxCategoryCodes.S, taxPercent: 22m, sellerAssignedID: "SIL-1");

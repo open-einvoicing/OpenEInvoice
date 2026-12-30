@@ -158,7 +158,7 @@ public class TicketBaiTests : TestBase
     } // !TestMissingDataIsRejected()
 
 
-    private static TicketBaiSettings _Settings() => new()
+    internal static TicketBaiSettings _Settings() => new()
     {
         License = "TBAIGIPRE00000000501",
         DeveloperTaxId = "P2000000F",
@@ -167,7 +167,7 @@ public class TicketBaiTests : TestBase
     };
 
 
-    private static InvoiceDescriptor _CreateInvoice(string no, InvoiceType type)
+    internal static InvoiceDescriptor _CreateInvoice(string no, InvoiceType type)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 11, 20, 11, 5, 7, DateTimeKind.Unspecified), CurrencyCodes.EUR);
         desc.Type = type;

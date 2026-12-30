@@ -212,7 +212,7 @@ internal class InvoiceDescriptorNfseWriter : IInvoiceDescriptorWriter
         {
             return "The provider needs a CNPJ (14 digits) or CPF (11 digits) as legal organization id or tax registration (FC).";
         }
-        if (!Regex.IsMatch(d.Seller.CityCode?.Trim() ?? string.Empty, "^[0-9]{7}$", RegexOptions.None, TimeSpan.FromSeconds(1)))
+        if (!Regex.IsMatch(d.Seller?.CityCode?.Trim() ?? string.Empty, "^[0-9]{7}$", RegexOptions.None, TimeSpan.FromSeconds(1)))
         {
             return "The provider needs the IBGE code of its municipality (Seller.CityCode, seven digits), which issues the NFS-e.";
         }
@@ -223,6 +223,10 @@ internal class InvoiceDescriptorNfseWriter : IInvoiceDescriptorWriter
         if ((d.Buyer?.Country != null) && (d.Buyer.Country != CountryCodes.BR))
         {
             return "Exports of services (foreign takers) are not supported.";
+        }
+        if ((InvoiceDescriptorNfeWriter.PartyID(d.Buyer, d.BuyerTaxRegistration) != null) && (d.Buyer == null))
+        {
+            return "The taker needs its name.";
         }
 
         var items = _Items(d);

@@ -207,7 +207,7 @@ internal class InvoiceDescriptorEtaWriter : IInvoiceDescriptorWriter
         {
             return "The seller needs its tax registration number (tax registration VA or FC, nine digits).";
         }
-        if (string.IsNullOrWhiteSpace(d.Seller.Name) || ((d.Seller.Country ?? CountryCodes.EG) != CountryCodes.EG))
+        if (string.IsNullOrWhiteSpace(d.Seller?.Name) || ((d.Seller.Country ?? CountryCodes.EG) != CountryCodes.EG))
         {
             return "The seller needs a name and an Egyptian address.";
         }
@@ -219,7 +219,7 @@ internal class InvoiceDescriptorEtaWriter : IInvoiceDescriptorWriter
         switch (ReceiverType(d))
         {
             case "B":
-                if (string.IsNullOrWhiteSpace(d.Buyer.Name) || (_CheckAddress(d.Buyer, "buyer") != null))
+                if (string.IsNullOrWhiteSpace(d.Buyer?.Name) || (_CheckAddress(d.Buyer, "buyer") != null))
                 {
                     return "An Egyptian business buyer needs a name and an address with governorate, city, street and building number.";
                 }

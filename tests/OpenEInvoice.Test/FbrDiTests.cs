@@ -172,7 +172,7 @@ public class FbrDiTests : TestBase
     /// <summary>
     /// The sale invoice of the DI technical specification v1.12
     /// </summary>
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("1", new DateTime(2025, 4, 21, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.PKR);
         desc.Seller = new Party { Name = "Company 8", CountrySubdivisionName = "Sindh", City = "Karachi", Country = CountryCodes.PK };

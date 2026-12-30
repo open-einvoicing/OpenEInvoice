@@ -115,7 +115,7 @@ public class SrbdtTests : TestBase
     } // !_AssertRule()
 
 
-    private static InvoiceDescriptor _CreateSerbianInvoice()
+    internal static InvoiceDescriptor _CreateSerbianInvoice()
     {
         var desc = InvoiceProvider.CreateInvoice();
         desc.Profile = Profile.SRBDT;

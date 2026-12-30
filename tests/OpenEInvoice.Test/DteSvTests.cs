@@ -185,7 +185,7 @@ public class DteSvTests : TestBase
     /// <summary>
     /// A comprobante de crédito fiscal: a buyer with NRC, a taxed line with discount, an exempt line and a taxed service with IVA withheld
     /// </summary>
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("11178", new DateTime(2026, 12, 10, 18, 30, 50, DateTimeKind.Unspecified), CurrencyCodes.USD);
         desc.UniversallyUniqueIdentifier = "4b166dbe-d99d-5091-abdd-95b83330ed3a";

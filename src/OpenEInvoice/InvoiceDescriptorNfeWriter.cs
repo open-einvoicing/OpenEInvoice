@@ -417,7 +417,7 @@ internal class InvoiceDescriptorNfeWriter : IInvoiceDescriptorWriter
 
     private static string _AddressError(Party party, string role, bool foreign)
     {
-        if (string.IsNullOrWhiteSpace(party.Street) || string.IsNullOrWhiteSpace(party.City))
+        if (string.IsNullOrWhiteSpace(party?.Street) || string.IsNullOrWhiteSpace(party.City))
         {
             return $"The {role} needs street and city.";
         }

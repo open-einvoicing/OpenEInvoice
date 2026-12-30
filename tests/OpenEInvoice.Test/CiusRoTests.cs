@@ -116,7 +116,7 @@ public class CiusRoTests : TestBase
     } // !_AssertRule()
 
 
-    private static InvoiceDescriptor _CreateRomanianInvoice()
+    internal static InvoiceDescriptor _CreateRomanianInvoice()
     {
         var desc = InvoiceProvider.CreateInvoice();
         desc.Profile = Profile.CIUSRO;

@@ -195,7 +195,7 @@ public class IndiaGstTests : TestBase
     } // !TestXmlIsNotTakenForTheGstInvoice()
 
 
-    private static InvoiceDescriptor _CreateIndianInvoice(bool allowances = true)
+    internal static InvoiceDescriptor _CreateIndianInvoice(bool allowances = true)
     {
         var desc = InvoiceDescriptor.CreateInvoice("INV/2026/0042", new DateTime(2026, 12, 10, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.INR);
         desc.SetSeller("Example Traders Private Limited", "560001", "Bengaluru", "12 MG Road", CountryCodes.IN);

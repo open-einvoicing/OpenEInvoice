@@ -306,7 +306,7 @@ public class NfeTests : TestBase
     } // !TestConsumerInvoiceWithCpfInTestEnvironment()
 
 
-    private static InvoiceDescriptor _CreateConsumerInvoice()
+    internal static InvoiceDescriptor _CreateConsumerInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("1-2001", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.BRL);
         desc.InvoiceIssueTime = "18:40:00";
@@ -324,7 +324,7 @@ public class NfeTests : TestBase
     } // !_CreateConsumerInvoice()
 
 
-    private static InvoiceDescriptor _CreateBrazilianInvoice()
+    internal static InvoiceDescriptor _CreateBrazilianInvoice()
     {
         var desc = InvoiceDescriptor.CreateInvoice("1-1042", new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Unspecified), CurrencyCodes.BRL);
         desc.InvoiceIssueTime = "10:15:00";

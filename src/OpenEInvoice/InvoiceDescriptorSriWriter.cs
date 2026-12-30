@@ -328,7 +328,7 @@ internal class InvoiceDescriptorSriWriter : IInvoiceDescriptorWriter
         var ruc = Ruc(d.BuyerTaxRegistration);
         if (ruc != null)
         {
-            return ("04", d.Buyer.Name, ruc);
+            return ("04", d.Buyer?.Name, ruc);
         }
         var foreign = (d.Buyer?.Country != null) && (d.Buyer.Country != CountryCodes.EC);
         var registered = (d.BuyerTaxRegistration ?? []).Select(r => r.No?.Trim()).FirstOrDefault(r => !string.IsNullOrEmpty(r));
@@ -340,7 +340,7 @@ internal class InvoiceDescriptorSriWriter : IInvoiceDescriptorWriter
             .FirstOrDefault(r => Regex.IsMatch(r, "^[0-9]{10}$", RegexOptions.None, TimeSpan.FromSeconds(1)));
         if (cedula != null)
         {
-            return ("05", d.Buyer.Name, cedula);
+            return ("05", d.Buyer?.Name, cedula);
         }
         if (!string.IsNullOrWhiteSpace(d.Buyer?.ID?.ID))
         {

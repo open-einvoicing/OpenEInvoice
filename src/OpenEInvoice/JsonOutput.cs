@@ -151,7 +151,11 @@ internal sealed class JsonOutput : IDisposable
     internal static XmlDocument Read(Stream stream)
     {
         var doc = new XmlDocument();
-        using var reader = JsonReaderWriterFactory.CreateJsonReader(stream, XmlDictionaryReaderQuotas.Max);
+        // the JSON reader closes its stream, which belongs to the caller
+        using var buffer = new MemoryStream();
+        stream.CopyTo(buffer);
+        buffer.Position = 0;
+        using var reader = JsonReaderWriterFactory.CreateJsonReader(buffer, XmlDictionaryReaderQuotas.Max);
         doc.Load(reader);
         return doc;
     } // !Read()

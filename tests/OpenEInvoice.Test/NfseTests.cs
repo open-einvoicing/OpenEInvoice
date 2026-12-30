@@ -173,7 +173,7 @@ public class NfseTests : TestBase
     } // !TestRejectsWhatTheSefinDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateBase(string no)
+    internal static InvoiceDescriptor _CreateBase(string no)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 12, 11, 10, 30, 0, DateTimeKind.Unspecified), CurrencyCodes.BRL);
         desc.SetSeller("Empresa Demo Ltda", null, "São Paulo", "Av. Paulista, 1000", CountryCodes.BR);
@@ -189,7 +189,7 @@ public class NfseTests : TestBase
     } // !_CreateBase()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase("900-31");
         var line = desc.AddTradeLineItem("Desenvolvimento de sistemas", netUnitPrice: 10000m, unitCode: QuantityCodes.C62, billedQuantity: 1m, categoryCode: TaxCategoryCodes.S, taxPercent: 5m);

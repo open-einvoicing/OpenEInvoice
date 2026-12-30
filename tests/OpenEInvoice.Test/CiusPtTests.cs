@@ -135,7 +135,7 @@ public class CiusPtTests : TestBase
     } // !_AssertRule()
 
 
-    private static InvoiceDescriptor _CreatePortugueseInvoice()
+    internal static InvoiceDescriptor _CreatePortugueseInvoice()
     {
         var desc = InvoiceProvider.CreateInvoice();
         desc.Profile = Profile.CIUSPT;

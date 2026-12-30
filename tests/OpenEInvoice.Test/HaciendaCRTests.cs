@@ -189,7 +189,7 @@ public class HaciendaCRTests : TestBase
     } // !TestRejectsWhatHaciendaDoesNotAccept()
 
 
-    private static InvoiceDescriptor _CreateBase(string no)
+    internal static InvoiceDescriptor _CreateBase(string no)
     {
         var desc = InvoiceDescriptor.CreateInvoice(no, new DateTime(2026, 12, 11, 10, 30, 0, DateTimeKind.Unspecified), CurrencyCodes.CRC);
         desc.SetSeller("Empresa Demo S.A.", "10101", "San José", "100 m norte del parque central", CountryCodes.CR);
@@ -210,7 +210,7 @@ public class HaciendaCRTests : TestBase
     } // !_AddItem()
 
 
-    private static InvoiceDescriptor _CreateInvoice()
+    internal static InvoiceDescriptor _CreateInvoice()
     {
         var desc = _CreateBase("001-00001-123");
         var line = _AddItem(desc, "Consultoría en TI", 50000m, 2m, QuantityCodes.HUR, TaxCategoryCodes.S, 13m);
