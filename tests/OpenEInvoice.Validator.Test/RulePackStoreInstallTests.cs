@@ -163,7 +163,7 @@ public class RulePackStoreInstallTests
         var compressed = new MemoryStream();
         using (var deflate = new DeflateStream(compressed, CompressionMode.Compress, leaveOpen: true))
         {
-            deflate.Write(new byte[100000], 0, 100000);
+            await deflate.WriteAsync(new byte[100000], 0, 100000);
         }
 
         compressed.Position = 0;

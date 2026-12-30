@@ -100,7 +100,7 @@ public class VeraPdfRunnerTests
     public async Task ProgramThatCannotBeStartedIsReported()
     {
         var file = Path.Combine(_folder, "verapdf.exe");
-        File.WriteAllText(file, "not a program");
+        await File.WriteAllTextAsync(file, "not a program");
         var report = await _Validate(new PdfAValidatorOptions { VeraPdfPath = file });
         Assert.Contains("could not be run", report.Warnings.Single(f => f.RuleId == "VERAPDF-FAILED").Message);
     }

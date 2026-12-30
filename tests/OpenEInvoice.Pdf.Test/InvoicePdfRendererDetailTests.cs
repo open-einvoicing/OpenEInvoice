@@ -182,18 +182,16 @@ public sealed class InvoicePdfRendererDetailTests
 
 
     [TestMethod]
-    public async Task RendersToStreamAndFile()
+    public void RendersToStreamAndFile()
     {
         var d = _CreateInvoice();
         using var stream = new MemoryStream();
         InvoicePdfRenderer.Render(d, stream);
-        using var asyncStream = new MemoryStream();
-        await InvoicePdfRenderer.RenderAsync(d, asyncStream);
         var path = Path.Combine(Path.GetTempPath(), "openeinvoice-" + Guid.NewGuid().ToString("N") + ".pdf");
         try
         {
             InvoicePdfRenderer.Render(d, path);
-            foreach (var pdf in new[] { stream.ToArray(), asyncStream.ToArray(), await File.ReadAllBytesAsync(path) })
+            foreach (var pdf in new[] { stream.ToArray(), File.ReadAllBytes(path) })
             {
                 Assert.HasCount(1, PdfFile.Open(pdf).GetPages());
             }
@@ -205,6 +203,18 @@ public sealed class InvoicePdfRendererDetailTests
 
         Assert.ThrowsExactly<ArgumentNullException>(() => InvoicePdfRenderer.Render(null!));
         Assert.ThrowsExactly<ArgumentNullException>(() => InvoicePdfRenderer.Render(d, (Stream)null!));
-        await Assert.ThrowsExactlyAsync<ArgumentNullException>(() => InvoicePdfRenderer.RenderAsync(d, null!));
     } // !RendersToStreamAndFile()
+
+
+    [TestMethod]
+    public async Task RendersToStreamAsync()
+    {
+        var d = _CreateInvoice();
+        using var stream = new MemoryStream();
+
+        await InvoicePdfRenderer.RenderAsync(d, stream);
+
+        Assert.HasCount(1, PdfFile.Open(stream.ToArray()).GetPages());
+        await Assert.ThrowsExactlyAsync<ArgumentNullException>(() => InvoicePdfRenderer.RenderAsync(d, null!));
+    } // !RendersToStreamAsync()
 }
