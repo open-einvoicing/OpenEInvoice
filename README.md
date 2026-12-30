@@ -10,7 +10,7 @@
 [![Release](https://github.com/open-einvoicing/OpenEInvoice/actions/workflows/release.yml/badge.svg)](https://github.com/open-einvoicing/OpenEInvoice/actions/workflows/release.yml)
 [![build dotnet](https://github.com/open-einvoicing/OpenEInvoice/actions/workflows/dotnet.yml/badge.svg)](https://github.com/open-einvoicing/OpenEInvoice/actions/workflows/dotnet.yml)
 [![Coverage](https://raw.githubusercontent.com/open-einvoicing/OpenEInvoice/badges/badge_linecoverage.svg)](https://github.com/open-einvoicing/OpenEInvoice/actions/workflows/dotnet.yml)
-[![Documentation](https://img.shields.io/badge/docs-open-einvoicing.github.io-blue)](https://open-einvoicing.github.io/OpenEInvoice/)
+[![Documentation](https://img.shields.io/badge/docs-open--einvoicing.github.io-blue)](https://open-einvoicing.github.io/OpenEInvoice/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/open-einvoicing/OpenEInvoice/blob/master/LICENSE.txt)
 
 OpenEInvoice is an open-source .NET library for reading and writing electronic invoices: ZUGFeRD, Factur-X and XRechnung as CII or UBL XML or embedded in PDF/A-3, Peppol, and the national e-invoice formats of more than 50 countries. One object model, `InvoiceDescriptor`, is written to every format, and reading detects the format by itself.
