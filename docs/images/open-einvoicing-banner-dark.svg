@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <title>Open-E-Invoicing</title>
+  <g transform="translate(40 40) scale(0.46875)">
+    <path fill="#B7A6FB" d="M88 104H328a32 32 0 0 1 32 32V472a32 32 0 0 1-32 32H88a32 32 0 0 1-32-32V136a32 32 0 0 1 32-32Z"/>
+    <path fill="#512BD4" d="M160 8H352L456 112V408a32 32 0 0 1-32 32H160a32 32 0 0 1-32-32V40a32 32 0 0 1 32-32Z"/>
+    <path fill="#9B83F0" d="M352 8V80a32 32 0 0 0 32 32H456Z"/>
+    <g transform="rotate(-16 292 264)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="42">
+      <path stroke="#C9BCFF" d="M196 264H388"/>
+      <path stroke="#FFFFFF" d="M388 264A96 96 0 1 0 351.1 339.6"/>
+    </g>
+  </g>
+  <text x="290" y="178" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="96" fill="#FFFFFF" letter-spacing="-2"><tspan font-weight="400">Open-</tspan><tspan font-weight="700" fill="#9B83F0">E-Invoicing</tspan></text>
+  <text x="294" y="232" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" fill="#B9B3CC">Open source tools for electronic invoicing</text>
+</svg>
