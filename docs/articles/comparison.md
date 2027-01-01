@@ -2,7 +2,7 @@
 
 OpenEInvoice continues the open-source library [ZUGFeRD-csharp](https://github.com/stephanstapel/ZUGFeRD-csharp), whose maintenance ended on 30 November 2026 with release 18.0.1. Its author now offers the commercial library [FactoorSharp](https://www.factoorsharp.de/en/Home/Index) as successor. This page compares the three.
 
-The ZUGFeRD-csharp column describes release 18.0.1. The FactoorSharp column only repeats what the vendor's website states (version 21.1, read on 15 December 2026; target frameworks, ZUGFeRD versions and profiles on 1 January 2027); "not stated" means the website does not say, not that the feature is missing. The vendor's pages are linked in [Sources](#sources). If something is outdated or wrong, please [open an issue](https://github.com/w8tcha/OpenEInvoice/issues).
+The ZUGFeRD-csharp column describes release 18.0.1. The FactoorSharp column only repeats what the vendor's website states (version 21.1, read on 15 December 2026; target frameworks, ZUGFeRD versions and profiles on 1 January 2027); "not stated" means the website does not say, not that the feature is missing. The vendor's pages are linked in [Sources](#sources). If something is outdated or wrong, please [open an issue](https://github.com/open-einvoicing/OpenEInvoice/issues).
 
 ## License and support
 
@@ -10,7 +10,7 @@ The ZUGFeRD-csharp column describes release 18.0.1. The FactoorSharp column only
 |---|---|---|---|
 | License | Apache-2.0, free | Apache-2.0, free | Commercial subscription per company: 399 to 1,099 EUR per year plus VAT, by company size |
 | Maintenance | Maintained | Ended on 30 November 2026, repository archived | Updates during the subscription |
-| Support | Community, [GitHub issues](https://github.com/w8tcha/OpenEInvoice/issues) | None | Technical support during the subscription, consulting on request |
+| Support | Community, [GitHub issues](https://github.com/open-einvoicing/OpenEInvoice/issues) | None | Technical support during the subscription, consulting on request |
 | Use after the subscription | (no subscription) | (no subscription) | Last version may still be used, without updates |
 | Licence check | None | None | The library contacts the vendor's server to check the licence key |
 | Source code | Open | Open | Not stated |

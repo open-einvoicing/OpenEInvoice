@@ -21,7 +21,7 @@
   <Target Name="_CreateNuGetReadme" BeforeTargets="_GetPackageFiles" Condition="'$(_OwnNuGetReadme)' != 'true'">
     <PropertyGroup>
       <_Readme>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)..\README.md'))</_Readme>
-      <_Readme>$([System.Text.RegularExpressions.Regex]::Replace($(_Readme), '(?s)&lt;picture&gt;.*?&lt;/picture&gt;', '![OpenEInvoice](https://raw.githubusercontent.com/w8tcha/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png)'))</_Readme>
+      <_Readme>$([System.Text.RegularExpressions.Regex]::Replace($(_Readme), '(?s)&lt;picture&gt;.*?&lt;/picture&gt;', '![OpenEInvoice](https://raw.githubusercontent.com/open-einvoicing/OpenEInvoice/master/docs/images/openeinvoice-banner-light.png)'))</_Readme>
     </PropertyGroup>
     <MakeDir Directories="$([System.IO.Path]::GetDirectoryName('$(_NuGetReadme)'))" />
     <WriteLinesToFile File="$(_NuGetReadme)" Lines="$([MSBuild]::Escape($(_Readme)))" Overwrite="true" Encoding="UTF-8" WriteOnlyWhenDifferent="true" />
