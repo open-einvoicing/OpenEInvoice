@@ -2,7 +2,7 @@
 
 OpenEInvoice continues the open-source library [ZUGFeRD-csharp](https://github.com/stephanstapel/ZUGFeRD-csharp), whose maintenance ended on 30 November 2026 with release 18.0.1. Its author now offers the commercial library [FactoorSharp](https://www.factoorsharp.de/en/Home/Index) as successor. This page compares the three.
 
-The ZUGFeRD-csharp column describes release 18.0.1. The FactoorSharp column only repeats what the vendor's website states (version 21.1, read on 15 December 2026); "not stated" means the website does not say, not that the feature is missing. The vendor's pages are linked in [Sources](#sources). If something is outdated or wrong, please [open an issue](https://github.com/w8tcha/OpenEInvoice/issues).
+The ZUGFeRD-csharp column describes release 18.0.1. The FactoorSharp column only repeats what the vendor's website states (version 21.1, read on 15 December 2026; target frameworks, ZUGFeRD versions and profiles on 1 January 2027); "not stated" means the website does not say, not that the feature is missing. The vendor's pages are linked in [Sources](#sources). If something is outdated or wrong, please [open an issue](https://github.com/w8tcha/OpenEInvoice/issues).
 
 ## License and support
 
@@ -19,15 +19,15 @@ The ZUGFeRD-csharp column describes release 18.0.1. The FactoorSharp column only
 
 | | OpenEInvoice | ZUGFeRD-csharp 18.0.1 | FactoorSharp |
 |---|---|---|---|
-| Core library | .NET Standard 2.0 and 2.1, .NET Framework 4.8, .NET 10, .NET 11 | .NET Standard 2.0 and 2.1, .NET Framework 4.6.1 and 4.8, .NET 8 | .NET 6 and later, .NET Framework 4.6 and 4.8 |
+| Core library | .NET Standard 2.0 and 2.1, .NET Framework 4.8, .NET 10, .NET 11 | .NET Standard 2.0 and 2.1, .NET Framework 4.6.1 and 4.8, .NET 8 | .NET Standard 2.0 and 2.1, .NET Framework 4.6.1 and later, .NET 8, .NET 10 |
 | PDF library | Built-in PDF engine, no third-party PDF library | PDFsharp-extended 1.3.0 | Not stated |
 
 ## Formats
 
 | | OpenEInvoice | ZUGFeRD-csharp 18.0.1 | FactoorSharp |
 |---|---|---|---|
-| ZUGFeRD / Factur-X | 1.0, 2.0, 2.1 to 2.6 / Factur-X 1.0 to 1.10 | 1.0, 2.0, 2.1 to 2.3 | 2.0, 2.4 (Factur-X 1.08), 2.5 (Factur-X 1.09); 2.3 no longer offered |
-| Profiles | MINIMUM, BASIC WL, BASIC, EN 16931, EXTENDED, XRECHNUNG | MINIMUM, BASIC WL, BASIC, EN 16931, EXTENDED, XRECHNUNG | MINIMUM, BASIC WL, EN 16931, EXTENDED, XRECHNUNG (BASIC not named) |
+| ZUGFeRD / Factur-X | 1.0, 2.0, 2.1 to 2.6 / Factur-X 1.0 to 1.10 | 1.0, 2.0, 2.1 to 2.3 | 1.0, 2.0, 2.4 (Factur-X 1.08), 2.5 (Factur-X 1.09); 2.3 no longer offered |
+| Profiles | MINIMUM, BASIC WL, BASIC, EN 16931, EXTENDED, XRECHNUNG | MINIMUM, BASIC WL, BASIC, EN 16931, EXTENDED, XRECHNUNG | MINIMUM, BASIC WL, BASIC, EN 16931, EXTENDED, XRECHNUNG |
 | XRechnung | 1.2 to 3.0.x, CII and UBL | CII and UBL | "All versions", CII and UBL |
 | Peppol BIS Billing 3.0 | Read and write | No | Read and write |
 | Peppol PINT and EN 16931 CIUS (NLCIUS, CIUS-RO, CIUS-PT, SRBDT, HR-CIUS) | Read and write | No | Not stated |
@@ -70,7 +70,7 @@ FactoorSharp, read on 15 December 2026:
 - [Home page](https://www.factoorsharp.de/en/Home/Index): features, prices, FAQ
 - [Versions](https://www.factoorsharp.de/en/Home/Versions): release notes up to version 21.1
 - [Migration from ZUGFeRD-csharp](https://www.factoorsharp.de/en/Home/Migration): supported versions and target frameworks, renamed types
-- [Getting started](https://www.factoorsharp.de/en/Home/GettingStarted): target frameworks
+- [Getting started](https://www.factoorsharp.de/en/Home/GettingStarted): target frameworks, ZUGFeRD versions, profiles (read on 1 January 2027)
 - [Peppol](https://www.factoorsharp.de/en/Home/PeppolDotNet): Peppol BIS Billing 3.0 scope
 - [Licence terms](https://www.factoorsharp.de/en/License/Index): subscription, licence check
 

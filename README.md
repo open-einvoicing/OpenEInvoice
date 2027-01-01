@@ -34,13 +34,13 @@ OpenEInvoice writes and reads the documents and signs PDFs (PAdES). The signatur
 
 ## Comparison
 
-ZUGFeRD-csharp, the library OpenEInvoice continues, was archived with release 18.0.1; its author now sells [FactoorSharp](https://www.factoorsharp.de/en/Home/Index) as commercial successor. In short (FactoorSharp as stated on its website on 15 December 2026):
+ZUGFeRD-csharp, the library OpenEInvoice continues, was archived with release 18.0.1; its author now sells [FactoorSharp](https://www.factoorsharp.de/en/Home/Index) as commercial successor. In short (FactoorSharp as stated on its website on 15 December 2026, ZUGFeRD versions and .NET targets on 1 January 2027):
 
 | | OpenEInvoice | ZUGFeRD-csharp 18.0.1 | FactoorSharp |
 |---|---|---|---|
 | License | Apache-2.0, free | Apache-2.0, free | Commercial subscription, from 399 EUR per year |
 | Maintenance | Maintained | Archived since 30 November 2026 | During the subscription |
-| ZUGFeRD / Factur-X | 1.0 to 2.6 / Factur-X 1.10 | 1.0 to 2.3 | 2.0, 2.4, 2.5 / Factur-X 1.09 |
+| ZUGFeRD / Factur-X | 1.0 to 2.6 / Factur-X 1.10 | 1.0 to 2.3 | 1.0, 2.0, 2.4, 2.5 / Factur-X 1.09 |
 | XRechnung (CII and UBL) | Yes | Yes | Yes |
 | Peppol BIS Billing 3.0 | Yes | No | Yes |
 | National formats of more than 50 countries | Read and write | No | Validation of Facturae, FatturaPA, ebInterface |
@@ -49,7 +49,7 @@ ZUGFeRD-csharp, the library OpenEInvoice continues, was archived with release 18
 | Digital PDF signature | Yes, PAdES B-B | No | Yes, PAdES |
 | Validation against the official Schematron rules | Yes, offline | No | Yes, offline and online |
 | Excel export | Yes | Not on NuGet | Not stated |
-| .NET | .NET Standard 2.0 and 2.1, .NET Framework 4.8, .NET 10, .NET 11 | .NET Standard 2.0 and 2.1, .NET Framework 4.6.1 and 4.8, .NET 8 | .NET 6+, .NET Framework 4.6 and 4.8 |
+| .NET | .NET Standard 2.0 and 2.1, .NET Framework 4.8, .NET 10, .NET 11 | .NET Standard 2.0 and 2.1, .NET Framework 4.6.1 and 4.8, .NET 8 | .NET Standard 2.0 and 2.1, .NET Framework 4.6.1 and later, .NET 8, .NET 10 |
 
 The [full comparison](https://open-einvoicing.github.io/OpenEInvoice/articles/comparison.html) lists all features with sources.
 
